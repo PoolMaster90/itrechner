@@ -1,6 +1,8 @@
 
 from strom import stromkosten_cent
 
+def test_beispiel():
+    assert stromkosten_cent(200, 24, 365, 30) == 52560
 
 def test_negativ_leistung():
     assert stromkosten_cent(-1, 24, 365, 30) == -1
